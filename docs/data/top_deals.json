@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:48:15.066292-03:00",
+  "generated_at": "2026-12-16T13:33:30.631241-03:00",
   "run_id": "2026-12-16",
   "sources_consulted": 16,
   "sources_failed": [
@@ -209,11 +209,11 @@
     },
     {
       "type": "flight",
-      "title": "Punta Cana All Inclusive! Pacotes com voos mais hospedagem a partir de R$ 7.830 por pessoa!",
+      "title": "Cataratas em até 12x sem juros! Pacotes baratos para Foz do Iguaçu a partir de R$ 1.109 por pessoa",
       "price_brl": 0.0,
       "total_3pax_brl": 0.0,
       "source": "melhores_destinos",
-      "booking_url": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-all-inclusive-decolar-punta-cana-15-12-26",
+      "booking_url": "https://www.melhoresdestinos.com.br/promocao/cataratas-pacotes-baratos-foz-do-iguacu-16dez26",
       "retrieved_at": "2026-12-16",
       "outbound_date": "",
       "return_date": "",
@@ -236,7 +236,7 @@
     },
     {
       "type": "flight",
-      "title": "Punta Cana All Inclusive! Pacotes com voos mais hospedagem a partir de R$ 7.830 por pessoa!",
+      "title": "Cataratas em até 12x sem juros! Pacotes baratos para Foz do Iguaçu a partir de R$ 1.109 por pessoa",
       "price_brl": 0.0,
       "total_3pax_brl": 0.0,
       "source": "melhores_destinos",
@@ -263,7 +263,7 @@
     },
     {
       "type": "flight",
-      "title": "Montanhas, salares e vinícolas: voos diretos para Salta, no Norte da Argentina, a partir de R$ 1.873 ida e volta",
+      "title": "Paraguai barato! Voos diretos para Assunção a partir de R$ 986 ida e volta saindo do Rio de Janeiro",
       "price_brl": 0.0,
       "total_3pax_brl": 0.0,
       "source": "melhores_destinos",
